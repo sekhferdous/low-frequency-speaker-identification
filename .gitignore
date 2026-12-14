@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.wav
+*.mp3
+*.flac
+input/
+cleaned/
+separated/
+
+# Generated analysis outputs
+results/
+detected/

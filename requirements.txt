@@ -1,0 +1,10 @@
+numpy
+scipy
+torch
+torchaudio
+soundfile
+librosa
+scikit-learn
+pyannote-audio
+speechbrain
+huggingface-hub
